@@ -1,0 +1,47 @@
+{
+ "handle": "ontology.level.measurement.repo.layers.pub",
+ "did": "did:plc:62iwe7vzuapqeu65ps5jeupd",
+ "pds": "https://repo.layers.pub",
+ "ontology": {
+  "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.ontology/695591a6b813a6e9bbfcd991",
+  "cid": "bafyreibpatxzieu57nyyfsme32npuquujtodhhqdzjiqvpyk3rdp6aef6e",
+  "name": "Measurement levels (scale types)"
+ },
+ "levels": {
+  "Bounded continuous": {
+   "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.typeDef/1362a93ebbd0902cd6d31727",
+   "cid": "bafyreiac2edqnn3xpas5ttlpwkf6y7kdkxpvp2xbevfug75mmyfzx6zirq",
+   "gloss": "A real value confined to a closed range with named endpoints (e.g. UDS factuality on [-3, 3], a normalized score on [0, 1])."
+  },
+  "Count": {
+   "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.typeDef/6bd23ba2258ba8398baf7f34",
+   "cid": "bafyreifxu7fyo44ozdpvrd7warfpei4e2hwmff5766g3pxpq3iitmscuxm",
+   "gloss": "Non-negative integers; a discrete ratio scale (e.g. number of arguments, frequency)."
+  },
+  "Cyclic": {
+   "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.typeDef/f262f2de9a306d7c95868925",
+   "cid": "bafyreiet3vzswrjnrkjgqs4c44wptvfmjw466ed7oxwng3i2ppwz43apiu",
+   "gloss": "Values on a circle where the maximum wraps to the minimum (e.g. hour-of-day, compass bearing, phase)."
+  },
+  "Interval": {
+   "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.typeDef/0647b16b6ea0c7d3f1ef1c93",
+   "cid": "bafyreihyszp5dr54xsaixxua6rkfiphm3qb64zvvrhn7laqzrnccmklfbi",
+   "gloss": "Ordered values with meaningful differences but an arbitrary zero (e.g. calendar date, temperature in Celsius)."
+  },
+  "Nominal": {
+   "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.typeDef/c9b480ec183f76924869c625",
+   "cid": "bafyreidqrkrmgavobnxcaqtarsl4xcxcyp72wgedbmpo4druo32bbww6l4",
+   "gloss": "Unordered categories; only equality is meaningful (e.g. part-of-speech, named-entity type)."
+  },
+  "Ordinal": {
+   "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.typeDef/fcd927e92999267680e3c871",
+   "cid": "bafyreibssurpjpknwgrajz2onkpq6ruihrlmucfsvdsbvnl4wi3rcptm3i",
+   "gloss": "Ordered categories without a defined distance between them (e.g. a 1-5 Likert acceptability rating, UDS proto-role likelihood)."
+  },
+  "Ratio": {
+   "uri": "at://did:plc:62iwe7vzuapqeu65ps5jeupd/pub.layers.ontology.typeDef/72844c811ef0cd0de270a7b1",
+   "cid": "bafyreib5umgp7sj3gdvogyj4hhcdmnpeaqo4xymh64vjqudzqo2ma7hu7m",
+   "gloss": "Ordered values with a meaningful difference and a true zero, so ratios are defined (e.g. reading time, magnitude estimate, count of tokens)."
+  }
+ }
+}

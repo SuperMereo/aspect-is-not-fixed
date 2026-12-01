@@ -1,0 +1,28 @@
+# Release configuration for the Layers metadata of White, Grimm, & Glass (2026).
+#
+# The Layers records are divided among accounts by lexicon namespace, as on
+# decomp.io and megaattitude.io. Each namespace has an account at
+# <namespace>.<stem>.repo.<domain>, and the catalog records are in the root account
+# at <stem>.repo.<domain>. Every Layers AT-URI the generator writes (and every
+# cross-reference between records) is derived from these DIDs. The record keys are
+# derived from the handles.
+stem = "aspect-is-not-fixed.eng"
+domain = "factslab.io"
+
+# The AT-URI of the paper's chive submission, which is in the first author's
+# account. The Layers paper and data-link records point at it.
+submission = "at://did:plc:34mbm5v3umztwvvgnttvcz6e/pub.chive.eprint.submission/3n35m52m6ls2h"
+
+# account -> DID
+[accounts]
+root = "did:plc:jpeizx4t6kfqdwogd3vnzejq"
+acquisition = "did:plc:rnhynb7ybw6p6xsbvxdrgzva"
+annotation = "did:plc:3oj3ajbi37rugy2mjmepd2wo"
+corpus = "did:plc:kxbio5mxtok3rxzesj6gmikn"
+eprint = "did:plc:icpdtdd33l2vdmnxqu7a6qgj"
+expression = "did:plc:um3udxravdio4lhdmef2ooo3"
+graph = "did:plc:uz3jknq7btsfugytdyjyh2rg"
+judgment = "did:plc:hzv23shtkomppe6uhnua7u4j"
+ontology = "did:plc:djqu4jesxmvvedg5n4ktewls"
+persona = "did:plc:kxcxmwrkugiv65i5c3x2ghha"
+resource = "did:plc:6vfjgtgskn6jh7oxrxdzzevt"
